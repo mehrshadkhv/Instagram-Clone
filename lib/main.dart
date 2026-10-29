@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:instagram/screens/login_screen.dart';
 import 'package:instagram/screens/splash_screen.dart';
 import 'package:instagram/screens/switch_account_screen.dart';
 
@@ -27,15 +28,12 @@ class Application extends StatelessWidget {
               borderRadius: BorderRadius.circular(15),
             ),
             foregroundColor: Colors.white,
-            textStyle: TextStyle(
-              fontFamily: 'GB',
-              fontSize: 16,
-            ),
+            textStyle: TextStyle(fontFamily: 'GB', fontSize: 16),
           ),
         ),
       ),
       debugShowCheckedModeBanner: false,
-      home: SwitchAccountScreen(),
+      home: LoginScreen(),
     );
   }
 }
