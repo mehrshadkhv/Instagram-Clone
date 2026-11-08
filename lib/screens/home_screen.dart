@@ -91,24 +91,6 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  Widget _getPostList() {
-    return ListView.builder(
-      physics: NeverScrollableScrollPhysics(),
-      shrinkWrap: true,
-      itemCount: 10,
-      itemBuilder: (context, index) {
-        return Column(
-          children: [
-            SizedBox(height: 34.0),
-            _getHeaderPost(),
-            SizedBox(height: 24.0),
-            _getPostContent(),
-          ],
-        );
-      },
-    );
-  }
-
   Widget _getPostContent() {
     return SizedBox(
       height: 440,
