@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:instagram/screens/home_screen.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:instagram/screens/search_screen.dart';
 
 void main() {
   runApp(Application());
@@ -31,7 +31,7 @@ class Application extends StatelessWidget {
         ),
       ),
       debugShowCheckedModeBanner: false,
-      home: HomeScreen(),
+      home: SearchScreen(),
     );
   }
 }
