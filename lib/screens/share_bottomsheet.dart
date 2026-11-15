@@ -1,5 +1,5 @@
 import 'dart:ui';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShareBottomSheet extends StatelessWidget {
   const ShareBottomSheet({this.controller, super.key});
@@ -123,7 +123,7 @@ class ShareBottomSheet extends StatelessWidget {
   Widget _getItemGrid() {
     return Column(
       children: [
-        Container(
+        SizedBox(
           width: 60,
           height: 60,
           child: ClipRRect(
