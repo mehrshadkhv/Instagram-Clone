@@ -1,3 +1,4 @@
+import 'package:instagram/screens/add_content_screen.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:instagram/screens/search_screen.dart';
 
@@ -31,7 +32,7 @@ class Application extends StatelessWidget {
         ),
       ),
       debugShowCheckedModeBanner: false,
-      home: SearchScreen(),
+      home: AddContentScreen(),
     );
   }
 }
