@@ -1,6 +1,5 @@
-import 'package:instagram/screens/add_content_screen.dart';
+import 'package:instagram/screens/activity_screen.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:instagram/screens/search_screen.dart';
 
 void main() {
   runApp(Application());
@@ -32,7 +31,7 @@ class Application extends StatelessWidget {
         ),
       ),
       debugShowCheckedModeBanner: false,
-      home: AddContentScreen(),
+      home: ActivityScreen(),
     );
   }
 }
