@@ -1,4 +1,4 @@
-import 'package:instagram/screens/activity_screen.dart';
+import 'package:instagram/screens/main_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -31,7 +31,7 @@ class Application extends StatelessWidget {
         ),
       ),
       debugShowCheckedModeBanner: false,
-      home: ActivityScreen(),
+      home: MainScreen(),
     );
   }
 }
