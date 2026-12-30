@@ -32,35 +32,6 @@ class HomeScreen extends StatelessWidget {
       body: SafeArea(
         child: CustomScrollView(
           slivers: [
-            SliverToBoxAdapter(
-              child: ElevatedButton(
-                onPressed: () {
-                  showModalBottomSheet(
-                    context: context,
-                    isScrollControlled: true,
-                    backgroundColor: Colors.transparent,
-                    barrierColor: Colors.transparent,
-                    elevation: 0,
-                    builder: (BuildContext context) {
-                      return Padding(
-                        padding: EdgeInsets.only(
-                          bottom: MediaQuery.of(context).viewInsets.bottom,
-                        ),
-                        child: DraggableScrollableSheet(
-                          initialChildSize: 0.5,
-                          minChildSize: 0.2,
-                          maxChildSize: 0.7,
-                          builder: (context, controller) {
-                            return ShareBottomSheet(controller: controller);
-                          },
-                        ),
-                      );
-                    },
-                  );
-                },
-                child: const Text('Open BottomSheet'),
-              ),
-            ),
             SliverToBoxAdapter(child: _getStoryList()),
             SliverList(
               delegate: SliverChildBuilderDelegate((context, index) {
@@ -69,7 +40,7 @@ class HomeScreen extends StatelessWidget {
                     SizedBox(height: 34.0),
                     _getHeaderPost(),
                     SizedBox(height: 24.0),
-                    _getPostContent(),
+                    _getPostContent(context),
                   ],
                 );
               }, childCount: 4),
@@ -93,7 +64,7 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  Widget _getPostContent() {
+  Widget _getPostContent(BuildContext context) {
     return SizedBox(
       height: 440,
       width: 394,
@@ -164,7 +135,37 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                       SizedBox(width: 42.0),
-                      Image.asset('assets/images/icon_share.png'),
+                      InkWell(
+                        onTap: () {
+                          showModalBottomSheet(
+                            context: context,
+                            isScrollControlled: true,
+                            backgroundColor: Colors.transparent,
+                            barrierColor: Colors.transparent,
+                            elevation: 0,
+                            builder: (BuildContext context) {
+                              return Padding(
+                                padding: EdgeInsets.only(
+                                  bottom: MediaQuery.of(
+                                    context,
+                                  ).viewInsets.bottom,
+                                ),
+                                child: DraggableScrollableSheet(
+                                  initialChildSize: 0.5,
+                                  minChildSize: 0.2,
+                                  maxChildSize: 0.8,
+                                  builder: (context, controller) {
+                                    return ShareBottomSheet(
+                                      controller: controller,
+                                    );
+                                  },
+                                ),
+                              );
+                            },
+                          );
+                        },
+                        child: Image.asset('assets/images/icon_share.png'),
+                      ),
                       SizedBox(width: 42.0),
                       Image.asset('assets/images/icon_save.png'),
                     ],
