@@ -1,3 +1,4 @@
+import 'package:instagram/constants/constants.dart';
 import 'package:instagram/model/enums/activity_type_enum.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -21,24 +22,24 @@ class _ActivityScreenState extends State<ActivityScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff1C1F2E),
+      backgroundColor: darkBackgroundColor,
       body: SafeArea(
         child: Column(
           children: [
             Container(
-              color: Color(0xff1C1F2E),
+              color: darkBackgroundColor,
               height: 70,
               child: TabBar(
                 controller: _tabController,
-                unselectedLabelColor: Colors.white,
-                labelColor: Colors.white,
+                unselectedLabelColor: whiteColor,
+                labelColor: whiteColor,
                 dividerColor: Colors.transparent,
                 labelStyle: TextStyle(
                   fontSize: 20,
                   fontFamily: 'GB',
-                  color: Colors.white,
+                  color: whiteColor,
                 ),
-                indicatorColor: Color(0xffF35383),
+                indicatorColor: pinkColor,
                 indicatorSize: TabBarIndicatorSize.tab,
                 indicatorWeight: 2,
                 indicatorPadding: EdgeInsets.symmetric(horizontal: 20.0),
@@ -71,7 +72,7 @@ class _ActivityScreenState extends State<ActivityScreen>
               style: TextStyle(
                 fontFamily: 'GB',
                 fontSize: 16,
-                color: Colors.white,
+                color: whiteColor,
               ),
             ),
           ),
@@ -89,7 +90,7 @@ class _ActivityScreenState extends State<ActivityScreen>
               style: TextStyle(
                 fontFamily: 'GB',
                 fontSize: 16,
-                color: Colors.white,
+                color: whiteColor,
               ),
             ),
           ),
@@ -107,7 +108,7 @@ class _ActivityScreenState extends State<ActivityScreen>
               style: TextStyle(
                 fontFamily: 'GB',
                 fontSize: 16,
-                color: Colors.white,
+                color: whiteColor,
               ),
             ),
           ),
@@ -129,10 +130,7 @@ class _ActivityScreenState extends State<ActivityScreen>
           Container(
             height: 6,
             width: 6,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: Color(0xffF35383),
-            ),
+            decoration: BoxDecoration(shape: BoxShape.circle, color: pinkColor),
           ),
           SizedBox(width: 7),
           SizedBox(
@@ -157,7 +155,7 @@ class _ActivityScreenState extends State<ActivityScreen>
                     style: TextStyle(
                       fontFamily: 'GB',
                       fontSize: 12,
-                      color: Colors.white,
+                      color: whiteColor,
                     ),
                   ),
                   SizedBox(width: 5),
@@ -166,7 +164,7 @@ class _ActivityScreenState extends State<ActivityScreen>
                     style: TextStyle(
                       fontFamily: 'GM',
                       fontSize: 12,
-                      color: Color(0xffC5C5C5),
+                      color: lightGreyColor,
                     ),
                   ),
                 ],
@@ -178,7 +176,7 @@ class _ActivityScreenState extends State<ActivityScreen>
                     style: TextStyle(
                       fontFamily: 'GB',
                       fontSize: 12,
-                      color: Color(0xffC5C5C5),
+                      color: lightGreyColor,
                     ),
                   ),
                   SizedBox(width: 5),
@@ -187,7 +185,7 @@ class _ActivityScreenState extends State<ActivityScreen>
                     style: TextStyle(
                       fontFamily: 'GM',
                       fontSize: 12,
-                      color: Colors.white,
+                      color: whiteColor,
                     ),
                   ),
                 ],
@@ -206,11 +204,11 @@ class _ActivityScreenState extends State<ActivityScreen>
       case ActivityStatus.followBack:
         return ElevatedButton(
           style: ElevatedButton.styleFrom(
-            backgroundColor: Color(0xffF35383),
+            backgroundColor: pinkColor,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(6.0),
             ),
-            foregroundColor: Colors.white,
+            foregroundColor: whiteColor,
             textStyle: TextStyle(fontFamily: 'GB', fontSize: 16),
           ),
           onPressed: () {},
@@ -223,8 +221,8 @@ class _ActivityScreenState extends State<ActivityScreen>
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(10),
             ),
-            side: BorderSide(color: Color(0xffC5C5C5), width: 2),
-            foregroundColor: Color(0xffC5C5C5),
+            side: BorderSide(color: lightGreyColor, width: 2),
+            foregroundColor: lightGreyColor,
             minimumSize: const Size(70, 36),
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
           ),

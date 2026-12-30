@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:dotted_border/dotted_border.dart';
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:instagram/screens/share_bottomsheet.dart';
 
@@ -10,9 +11,9 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff1C1F2E),
+      backgroundColor: darkBackgroundColor,
       appBar: AppBar(
-        backgroundColor: Color(0xff1C1F2E),
+        backgroundColor: darkBackgroundColor,
         elevation: 0,
         title: SizedBox(
           width: 128,
@@ -49,9 +50,10 @@ class HomeScreen extends StatelessWidget {
                           initialChildSize: 0.5,
                           minChildSize: 0.2,
                           maxChildSize: 0.7,
-                          builder: (context, controller){
-                          return ShareBottomSheet(controller: controller,);
-                        }),
+                          builder: (context, controller) {
+                            return ShareBottomSheet(controller: controller);
+                          },
+                        ),
                       );
                     },
                   );
@@ -141,7 +143,7 @@ class HomeScreen extends StatelessWidget {
                             style: TextStyle(
                               fontFamily: 'GB',
                               fontSize: 14.0,
-                              color: Colors.white,
+                              color: whiteColor,
                             ),
                           ),
                         ],
@@ -156,7 +158,7 @@ class HomeScreen extends StatelessWidget {
                             style: TextStyle(
                               fontFamily: 'GB',
                               fontSize: 14.0,
-                              color: Colors.white,
+                              color: whiteColor,
                             ),
                           ),
                         ],
@@ -192,7 +194,7 @@ class HomeScreen extends StatelessWidget {
                   'amirahmadadibii',
                   style: TextStyle(
                     fontFamily: 'GB',
-                    color: Colors.white,
+                    color: whiteColor,
                     fontSize: 12,
                   ),
                 ),
@@ -200,7 +202,7 @@ class HomeScreen extends StatelessWidget {
                   'امیراحمد برنامه‌نویس موبایل',
                   style: TextStyle(
                     fontFamily: 'SM',
-                    color: Colors.white,
+                    color: whiteColor,
                     fontSize: 12,
                   ),
                 ),
@@ -222,7 +224,7 @@ class HomeScreen extends StatelessWidget {
           DottedBorder(
             options: RoundedRectDottedBorderOptions(
               radius: Radius.circular(17),
-              color: Color(0xffF35383),
+              color: pinkColor,
               dashPattern: [40, 10],
               strokeWidth: 2,
               padding: EdgeInsets.all(4),
@@ -237,10 +239,7 @@ class HomeScreen extends StatelessWidget {
             ),
           ),
           SizedBox(height: 10),
-          Text(
-            'Mehrshad',
-            style: TextStyle(fontSize: 10, color: Colors.white),
-          ),
+          Text('Amirahmad', style: TextStyle(fontSize: 10, color: whiteColor)),
         ],
       ),
     );
@@ -250,7 +249,7 @@ class HomeScreen extends StatelessWidget {
     return DottedBorder(
       options: RoundedRectDottedBorderOptions(
         radius: Radius.circular(17),
-        color: Color(0xffF35383),
+        color: pinkColor,
         dashPattern: [40, 10],
         strokeWidth: 2,
         padding: EdgeInsets.all(4),
@@ -275,7 +274,7 @@ class HomeScreen extends StatelessWidget {
             height: 64,
             width: 64,
             decoration: BoxDecoration(
-              color: Colors.white,
+              color: whiteColor,
               borderRadius: BorderRadius.circular(17),
             ),
             child: Padding(
@@ -284,7 +283,7 @@ class HomeScreen extends StatelessWidget {
                 width: 60,
                 height: 60,
                 decoration: BoxDecoration(
-                  color: Color(0xff1C1F2E),
+                  color: darkBackgroundColor,
                   borderRadius: BorderRadius.circular(15),
                 ),
                 child: Image.asset('assets/images/icon_plus.png'),
@@ -292,10 +291,7 @@ class HomeScreen extends StatelessWidget {
             ),
           ),
           SizedBox(height: 10),
-          Text(
-            'Your Story',
-            style: TextStyle(fontSize: 10, color: Colors.white),
-          ),
+          Text('Your Story', style: TextStyle(fontSize: 10, color: whiteColor)),
         ],
       ),
     );

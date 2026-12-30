@@ -1,4 +1,5 @@
 import 'dart:ui';
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 
 class ShareBottomSheet extends StatelessWidget {
@@ -40,7 +41,7 @@ class ShareBottomSheet extends StatelessWidget {
                     width: 67,
                     margin: EdgeInsets.only(top: 10.0, bottom: 22.0),
                     decoration: BoxDecoration(
-                      color: Colors.white,
+                      color: whiteColor,
                       borderRadius: BorderRadius.all(Radius.circular(100)),
                     ),
                   ),
@@ -52,7 +53,7 @@ class ShareBottomSheet extends StatelessWidget {
                         style: TextStyle(
                           fontFamily: 'GB',
                           fontSize: 24.0,
-                          color: Colors.white,
+                          color: whiteColor,
                         ),
                       ),
                       Image.asset('assets/images/icon_share_bottomsheet.png'),
@@ -77,7 +78,7 @@ class ShareBottomSheet extends StatelessWidget {
                                 enabledBorder: InputBorder.none,
                                 focusedBorder: InputBorder.none,
                                 hintText: 'Search...',
-                                hintStyle: TextStyle(color: Colors.white),
+                                hintStyle: TextStyle(color: whiteColor),
                               ),
                             ),
                           ),
@@ -133,9 +134,9 @@ class ShareBottomSheet extends StatelessWidget {
         ),
         SizedBox(height: 10),
         Text(
-          'Mehrshad',
+          'Amirahmad',
           textAlign: TextAlign.center,
-          style: TextStyle(fontFamily: 'GB', fontSize: 12, color: Colors.white),
+          style: TextStyle(fontFamily: 'GB', fontSize: 12, color: whiteColor),
         ),
       ],
     );

@@ -1,3 +1,4 @@
+import 'package:instagram/constants/constants.dart';
 import 'package:instagram/screens/main_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -16,16 +17,16 @@ class Application extends StatelessWidget {
           headlineMedium: TextStyle(
             fontFamily: 'GB',
             fontSize: 16,
-            color: Colors.white,
+            color: whiteColor,
           ),
         ),
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
-            backgroundColor: Color(0xffF35383),
+            backgroundColor: pinkColor,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(15),
             ),
-            foregroundColor: Colors.white,
+            foregroundColor: whiteColor,
             textStyle: TextStyle(fontFamily: 'GB', fontSize: 16),
           ),
         ),

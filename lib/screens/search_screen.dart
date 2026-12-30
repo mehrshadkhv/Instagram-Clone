@@ -1,4 +1,5 @@
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SearchScreen extends StatelessWidget {
@@ -7,7 +8,7 @@ class SearchScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff1C1F2E),
+      backgroundColor: darkBackgroundColor,
       body: SafeArea(
         child: CustomScrollView(
           slivers: [
@@ -60,7 +61,7 @@ class SearchScreen extends StatelessWidget {
       height: 46.0,
       margin: EdgeInsets.only(left: 18.0, right: 18.0, top: 12.0),
       decoration: BoxDecoration(
-        color: Color(0xff272B40),
+        color: secondaryBackgroundColor,
         borderRadius: BorderRadius.all(Radius.circular(13.0)),
       ),
       child: Padding(
@@ -75,7 +76,7 @@ class SearchScreen extends StatelessWidget {
                   enabledBorder: InputBorder.none,
                   focusedBorder: InputBorder.none,
                   hintText: 'Search...',
-                  hintStyle: TextStyle(color: Colors.white),
+                  hintStyle: TextStyle(color: whiteColor),
                 ),
               ),
             ),
@@ -98,7 +99,7 @@ class SearchScreen extends StatelessWidget {
           return Container(
             margin: EdgeInsets.only(right: 16.0, left: 16.0),
             decoration: BoxDecoration(
-              color: Color(0xff272B40),
+              color: secondaryBackgroundColor,
               borderRadius: BorderRadius.all(Radius.circular(8.0)),
             ),
             child: Center(
@@ -108,9 +109,9 @@ class SearchScreen extends StatelessWidget {
                   vertical: 4.0,
                 ),
                 child: Text(
-                  'Mehrshad $index',
+                  'Amirahmad',
                   style: TextStyle(
-                    color: Colors.white,
+                    color: whiteColor,
                     fontSize: 12.0,
                     fontFamily: 'GM',
                   ),

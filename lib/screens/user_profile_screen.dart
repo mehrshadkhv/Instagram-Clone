@@ -1,4 +1,5 @@
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 
 class UserProfileScreen extends StatelessWidget {
@@ -7,7 +8,7 @@ class UserProfileScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff1C1F2E),
+      backgroundColor: darkBackgroundColor,
       body: DefaultTabController(
         length: 2,
         child: NestedScrollView(
@@ -19,7 +20,7 @@ class UserProfileScreen extends StatelessWidget {
                 actions: [
                   Padding(
                     padding: const EdgeInsets.only(top: 18, right: 18),
-                    child: Icon(Icons.menu, color: Colors.white),
+                    child: Icon(Icons.menu, color: whiteColor),
                   ),
                 ],
                 bottom: PreferredSize(
@@ -27,7 +28,7 @@ class UserProfileScreen extends StatelessWidget {
                   child: Container(
                     height: 14,
                     decoration: BoxDecoration(
-                      color: Color(0xff1C1F2E),
+                      color: darkBackgroundColor,
                       borderRadius: BorderRadius.only(
                         topLeft: Radius.circular(15),
                         topRight: Radius.circular(15),
@@ -35,7 +36,7 @@ class UserProfileScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-                backgroundColor: Color(0xffF35383),
+                backgroundColor: pinkColor,
                 expandedHeight: 173,
                 flexibleSpace: FlexibleSpaceBar(
                   background: Image.asset(
@@ -51,7 +52,7 @@ class UserProfileScreen extends StatelessWidget {
                 delegate: TabBarViewDelegate(
                   tabBar: TabBar(
                     dividerColor: Colors.transparent,
-                    indicatorColor: Color(0xffF35383),
+                    indicatorColor: pinkColor,
                     indicatorSize: TabBarIndicatorSize.tab,
                     indicatorWeight: 2,
                     tabs: [
@@ -125,7 +126,7 @@ class UserProfileScreen extends StatelessWidget {
             height: 70,
             width: 70,
             decoration: BoxDecoration(
-              border: Border.all(color: Color(0xffF35383), width: 2),
+              border: Border.all(color: pinkColor, width: 2),
               borderRadius: BorderRadius.all(Radius.circular(17)),
             ),
             child: Padding(
@@ -152,7 +153,7 @@ class UserProfileScreen extends StatelessWidget {
                     style: TextStyle(
                       fontFamily: 'SM',
                       fontSize: 12,
-                      color: Colors.white,
+                      color: whiteColor,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
@@ -162,7 +163,7 @@ class UserProfileScreen extends StatelessWidget {
                     style: TextStyle(
                       fontFamily: 'GB',
                       fontSize: 12,
-                      color: Color(0xffC5C5C5),
+                      color: lightGreyColor,
                     ),
                   ),
                 ],
@@ -187,7 +188,7 @@ class TabBarViewDelegate extends SliverPersistentHeaderDelegate {
     double shrinkOffset,
     bool overlapsContent,
   ) {
-    return Container(color: Color(0xff1C1F2E), child: _tabBar);
+    return Container(color: darkBackgroundColor, child: _tabBar);
   }
 
   @override

@@ -1,3 +1,4 @@
+import 'package:instagram/constants/constants.dart';
 import 'package:instagram/screens/activity_screen.dart';
 import 'package:instagram/screens/add_content_screen.dart';
 import 'package:instagram/screens/home_screen.dart';
@@ -33,7 +34,7 @@ class _MainScreenState extends State<MainScreen> {
           ),
           child: BottomNavigationBar(
             type: BottomNavigationBarType.fixed,
-            backgroundColor: Color(0xff1C1F2E),
+            backgroundColor: darkBackgroundColor,
             currentIndex: _selectedBottomNavigationItem,
             onTap: (int index) {
               setState(() {
@@ -74,7 +75,7 @@ class _MainScreenState extends State<MainScreen> {
                   height: 30,
                   width: 30,
                   decoration: BoxDecoration(
-                    border: Border.all(color: Color(0xffC5C5C5), width: 2),
+                    border: Border.all(color: lightGreyColor, width: 2),
                     borderRadius: BorderRadius.all(Radius.circular(8)),
                   ),
                   child: ClipRRect(
@@ -89,7 +90,7 @@ class _MainScreenState extends State<MainScreen> {
                   height: 30,
                   width: 30,
                   decoration: BoxDecoration(
-                    border: Border.all(color: Color(0xffF35383), width: 2),
+                    border: Border.all(color: pinkColor, width: 2),
                     borderRadius: BorderRadius.all(Radius.circular(8)),
                   ),
                   child: ClipRRect(

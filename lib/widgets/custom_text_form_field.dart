@@ -1,3 +1,4 @@
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CustomTextFormField extends StatelessWidget {
@@ -45,15 +46,15 @@ class CustomTextFormField extends StatelessWidget {
       textInputAction: textInputAction,
       onFieldSubmitted: onFieldSubmitted,
       validator: validator,
-      style: const TextStyle(color: Colors.white),
+      style: const TextStyle(color: whiteColor),
       decoration: InputDecoration(
         enabledBorder: const OutlineInputBorder(
           borderRadius: BorderRadius.all(Radius.circular(15)),
-          borderSide: BorderSide(color: Color(0xffC5C5C5), width: 3.0),
+          borderSide: BorderSide(color: lightGreyColor, width: 3.0),
         ),
         focusedBorder: const OutlineInputBorder(
           borderRadius: BorderRadius.all(Radius.circular(15)),
-          borderSide: BorderSide(color: Color(0xffF35383), width: 3.0),
+          borderSide: BorderSide(color: pinkColor, width: 3.0),
         ),
         errorBorder: const OutlineInputBorder(
           borderRadius: BorderRadius.all(Radius.circular(15)),
@@ -65,16 +66,16 @@ class CustomTextFormField extends StatelessWidget {
         ),
         labelText: labelText,
         hintText: hintText,
-        hintStyle: const TextStyle(color: Color(0xffC5C5C5)),
+        hintStyle: const TextStyle(color: lightGreyColor),
         labelStyle: const TextStyle(
           fontFamily: 'GB',
           fontSize: 20,
-          color: Colors.white,
+          color: whiteColor,
         ),
         floatingLabelStyle: const TextStyle(
           fontFamily: 'GB',
           fontSize: 20,
-          color: Color(0xffF35383),
+          color: pinkColor,
         ),
         contentPadding: const EdgeInsets.symmetric(
           horizontal: 15,

@@ -1,3 +1,4 @@
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AddContentScreen extends StatelessWidget {
@@ -6,17 +7,17 @@ class AddContentScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff1C1F2E),
+      backgroundColor: darkBackgroundColor,
       body: SafeArea(
         child: Stack(
-           alignment: AlignmentDirectional.bottomCenter,
+          alignment: AlignmentDirectional.bottomCenter,
           children: [
             _getWholeScrollingPart(),
             Container(
               height: 83,
               width: double.infinity,
               decoration: BoxDecoration(
-                color: Color(0xff272B40),
+                color: secondaryBackgroundColor,
                 borderRadius: BorderRadius.only(
                   topLeft: Radius.circular(15),
                   topRight: Radius.circular(15),
@@ -31,7 +32,7 @@ class AddContentScreen extends StatelessWidget {
                     Text(
                       'Draft',
                       style: TextStyle(
-                        color: Color(0xffF35383),
+                        color: pinkColor,
                         fontSize: 16,
                         fontFamily: 'GB',
                       ),
@@ -39,7 +40,7 @@ class AddContentScreen extends StatelessWidget {
                     Text(
                       'Gallery',
                       style: TextStyle(
-                        color: Colors.white,
+                        color: whiteColor,
                         fontSize: 16,
                         fontFamily: 'GB',
                       ),
@@ -47,7 +48,7 @@ class AddContentScreen extends StatelessWidget {
                     Text(
                       'Take',
                       style: TextStyle(
-                        color: Colors.white,
+                        color: whiteColor,
                         fontSize: 16,
                         fontFamily: 'GB',
                       ),
@@ -106,7 +107,7 @@ class AddContentScreen extends StatelessWidget {
             style: TextStyle(
               fontFamily: 'GB',
               fontSize: 24.0,
-              color: Colors.white,
+              color: whiteColor,
             ),
           ),
           SizedBox(width: 10),
@@ -117,7 +118,7 @@ class AddContentScreen extends StatelessWidget {
             style: TextStyle(
               fontFamily: 'GB',
               fontSize: 16.0,
-              color: Colors.white,
+              color: whiteColor,
             ),
           ),
           SizedBox(width: 5),

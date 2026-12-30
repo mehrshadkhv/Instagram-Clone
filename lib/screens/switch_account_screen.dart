@@ -1,5 +1,6 @@
 import 'dart:ui';
 
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SwitchAccountScreen extends StatelessWidget {
@@ -8,7 +9,7 @@ class SwitchAccountScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff1C1F2E),
+      backgroundColor: darkBackgroundColor,
       body: Column(
         children: [
           Expanded(
@@ -100,7 +101,7 @@ class SwitchAccountScreen extends StatelessWidget {
                   'Sign up',
                   style: TextStyle(
                     fontFamily: 'GB',
-                    color: Colors.white,
+                    color: whiteColor,
                     fontSize: 16,
                   ),
                 ),

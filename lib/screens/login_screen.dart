@@ -1,3 +1,4 @@
+import 'package:instagram/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:instagram/widgets/custom_text_form_field.dart';
 
@@ -22,9 +23,7 @@ class _LoginScreenState extends State<LoginScreen> {
   }
 
   void _submitForm() {
-    if (_formKey.currentState!.validate()) {
-      // TODO: Handle login logic
-    }
+    if (_formKey.currentState!.validate()) {}
   }
 
   @override
@@ -36,7 +35,7 @@ class _LoginScreenState extends State<LoginScreen> {
         gradient: LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: [Color(0xff323A99), Color(0xffF98BFC)],
+          colors: [gradientStartColor, gradientEndColor],
         ),
       ),
       child: Scaffold(
@@ -81,7 +80,7 @@ class _LoginScreenState extends State<LoginScreen> {
     return Container(
       width: double.infinity,
       decoration: BoxDecoration(
-        color: Color(0xff1C1F2E),
+        color: darkBackgroundColor,
         borderRadius: BorderRadius.only(
           topLeft: Radius.circular(15),
           topRight: Radius.circular(15),
@@ -100,7 +99,7 @@ class _LoginScreenState extends State<LoginScreen> {
               children: [
                 Text(
                   'Sign in to ',
-                  style: TextStyle(color: Colors.white, fontSize: 20),
+                  style: TextStyle(color: whiteColor, fontSize: 20),
                 ),
                 Image(image: AssetImage('assets/images/mood.png')),
               ],
@@ -142,7 +141,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 suffixIcon: IconButton(
                   icon: Icon(
                     _isObscure ? Icons.visibility_off : Icons.visibility,
-                    color: Colors.white,
+                    color: whiteColor,
                   ),
                   onPressed: () {
                     setState(() {
@@ -189,7 +188,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   'Sign up',
                   style: TextStyle(
                     fontFamily: 'GB',
-                    color: Colors.white,
+                    color: whiteColor,
                     fontSize: 16,
                   ),
                 ),
