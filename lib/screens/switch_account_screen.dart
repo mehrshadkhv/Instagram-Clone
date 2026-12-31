@@ -2,6 +2,7 @@ import 'dart:ui';
 
 import 'package:instagram/constants/constants.dart';
 import 'package:instagram/screens/login_screen.dart';
+import 'package:instagram/screens/sign_up_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SwitchAccountScreen extends StatelessWidget {
@@ -112,12 +113,20 @@ class SwitchAccountScreen extends StatelessWidget {
                   ),
                 ),
                 SizedBox(width: 5),
-                Text(
-                  'Sign up',
-                  style: TextStyle(
-                    fontFamily: 'GB',
-                    color: whiteColor,
-                    fontSize: 16,
+                InkWell(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => SignUpScreen()),
+                    );
+                  },
+                  child: Text(
+                    'Sign up',
+                    style: TextStyle(
+                      fontFamily: 'GB',
+                      color: whiteColor,
+                      fontSize: 16,
+                    ),
                   ),
                 ),
               ],
