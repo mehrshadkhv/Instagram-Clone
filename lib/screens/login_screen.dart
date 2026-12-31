@@ -1,4 +1,5 @@
 import 'package:instagram/constants/constants.dart';
+import 'package:instagram/screens/main_screen.dart';
 import 'package:instagram/screens/sign_up_screen.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:instagram/widgets/custom_text_form_field.dart';
@@ -24,7 +25,14 @@ class _LoginScreenState extends State<LoginScreen> {
   }
 
   void _submitForm() {
-    if (_formKey.currentState!.validate()) {}
+    if (_formKey.currentState!.validate()) {
+      FocusScope.of(context).unfocus();
+      Navigator.pushAndRemoveUntil(
+        context,
+        MaterialPageRoute(builder: (context) => const MainScreen()),
+        (route) => false,
+      );
+    }
   }
 
   @override
@@ -167,7 +175,7 @@ class _LoginScreenState extends State<LoginScreen> {
               width: 129,
               child: ElevatedButton(
                 style: Theme.of(context).elevatedButtonTheme.style,
-                onPressed: () {},
+                onPressed: _submitForm,
                 child: Text('Sign in'),
               ),
             ),
@@ -187,9 +195,11 @@ class _LoginScreenState extends State<LoginScreen> {
                 SizedBox(width: 5),
                 InkWell(
                   onTap: () {
-                    Navigator.push(
+                    Navigator.pushReplacement(
                       context,
-                      MaterialPageRoute(builder: (context) => SignUpScreen()),
+                      MaterialPageRoute(
+                        builder: (context) => const SignUpScreen(),
+                      ),
                     );
                   },
                   child: Text(

@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:instagram/constants/constants.dart';
 import 'package:instagram/screens/login_screen.dart';
+import 'package:instagram/screens/main_screen.dart';
 import 'package:instagram/widgets/custom_text_form_field.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -239,36 +240,17 @@ class _SignUpScreenState extends State<SignUpScreen> {
   Future<void> _performSignUp(SignUpFormData data) async {
     if (widget.onSubmit != null) {
       await widget.onSubmit!(data);
-      return;
     }
-
-    // Brief delay to display the loading state without faking registration.
-    await Future<void>.delayed(const Duration(milliseconds: 500));
 
     if (!mounted) {
       return;
     }
 
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(
-        SnackBar(
-          backgroundColor: secondaryBackgroundColor,
-          behavior: SnackBarBehavior.floating,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
-            side: const BorderSide(color: pinkColor, width: 1),
-          ),
-          content: const Text(
-            'Form validated. Backend registration is not connected yet.',
-            style: TextStyle(
-              fontFamily: 'GM',
-              fontSize: 14,
-              color: whiteColor,
-            ),
-          ),
-        ),
-      );
+    Navigator.pushAndRemoveUntil(
+      context,
+      MaterialPageRoute(builder: (context) => const MainScreen()),
+      (route) => false,
+    );
   }
 
   void _navigateToSignIn() {

@@ -2,7 +2,6 @@ import 'dart:ui';
 
 import 'package:instagram/constants/constants.dart';
 import 'package:instagram/screens/login_screen.dart';
-import 'package:instagram/screens/sign_up_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SwitchAccountScreen extends StatelessWidget {
@@ -92,40 +91,6 @@ class SwitchAccountScreen extends StatelessWidget {
                           ],
                         ),
                       ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.only(top: 132, bottom: 63),
-            child: Row(
-              mainAxisSize: MainAxisSize.max,
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Text(
-                  'Don\'t have an account? /',
-                  style: TextStyle(
-                    fontFamily: 'GB',
-                    color: Colors.grey[700],
-                    fontSize: 16,
-                  ),
-                ),
-                SizedBox(width: 5),
-                InkWell(
-                  onTap: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (context) => SignUpScreen()),
-                    );
-                  },
-                  child: Text(
-                    'Sign up',
-                    style: TextStyle(
-                      fontFamily: 'GB',
-                      color: whiteColor,
-                      fontSize: 16,
                     ),
                   ),
                 ),
