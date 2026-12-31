@@ -4,7 +4,7 @@
 
 A dark-themed Instagram clone UI built with Flutter and Dart. It covers the full front-end flow from splash and authentication screens to the home feed, explore grid, post creation layout, activity tabs, user profile, and account switching.
 
-![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-3.50.0-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-%5E3.12.0-0175C2?logo=dart&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
@@ -100,7 +100,7 @@ Bundled fonts declared in `pubspec.yaml` include the **Gilroy** family (`GR`, `G
 
 ### Prerequisites
 
-- Flutter SDK installed and on your `PATH`
+- Flutter SDK `3.50.0` installed and on your `PATH`
 - Dart SDK `^3.12.0`
 - An Android emulator, iOS simulator, or connected physical device
 

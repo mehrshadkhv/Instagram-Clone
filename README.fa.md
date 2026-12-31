@@ -8,7 +8,7 @@
 
 <div dir="ltr" align="left">
 
-![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-3.50.0-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-%5E3.12.0-0175C2?logo=dart&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
@@ -110,7 +110,7 @@ lib/
 
 ### پیش‌نیازها
 
-- نصب بودن Flutter SDK و دسترسی به دستور `flutter` در `PATH`
+- نصب بودن Flutter SDK نسخه `3.50.0` و دسترسی به دستور `flutter` در `PATH`
 - Dart SDK نسخه `^3.12.0`
 - شبیه‌ساز اندروید، iOS یا دستگاه فیزیکی متصل
 
