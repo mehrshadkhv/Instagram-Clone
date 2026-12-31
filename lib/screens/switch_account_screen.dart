@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:instagram/constants/constants.dart';
+import 'package:instagram/screens/login_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SwitchAccountScreen extends StatelessWidget {
@@ -64,14 +65,28 @@ class SwitchAccountScreen extends StatelessWidget {
                                 style: Theme.of(
                                   context,
                                 ).elevatedButtonTheme.style,
-                                onPressed: () {},
+                                onPressed: () {
+                                  Navigator.pop(context);
+                                },
                                 child: Text('Confirm'),
                               ),
                             ),
                             SizedBox(height: 20),
-                            Text(
-                              'Switch Account',
-                              style: Theme.of(context).textTheme.headlineMedium,
+                            InkWell(
+                              onTap: () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (context) => LoginScreen(),
+                                  ),
+                                );
+                              },
+                              child: Text(
+                                'Switch Account',
+                                style: Theme.of(
+                                  context,
+                                ).textTheme.headlineMedium,
+                              ),
                             ),
                           ],
                         ),
